@@ -18,16 +18,8 @@
             return false;
         }
 
-        try {
-            const parsedUrl = new URL(cleanValue);
-
-            return (
-                parsedUrl.protocol === "http:" ||
-                parsedUrl.protocol === "https:"
-            );
-        } catch {
-            return false;
-        }
+        // Deliberate defect for Task 6: bypass URL validation
+        return true;
     }
 
     function validateSubmission(submission) {
